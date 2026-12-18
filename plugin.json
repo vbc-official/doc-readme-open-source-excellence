@@ -1,0 +1,17 @@
+{
+  "name": "doc-readme-open-source-excellence",
+  "displayName": "Writing Clear, High-Adoption Open-Source READMEs and Quickstarts (Viết README mã nguồn mở và Quickstart thu hút người dùng)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/doc-readme-open-source-excellence",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Writing Clear, High-Adoption Open-Source READMEs and Quickstarts | Viết README mã nguồn mở và Quickstart thu hút người dùng - Hướng dẫn viết README mã nguồn mở và tài liệu quickstart 5",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply doc-readme-open-source-excellence (Viết README mã nguồn mở và Quickstart thu hút người dùng) to my current task",
+    "Validate inputs and checklist for doc-readme-open-source-excellence"
+  ]
+}
